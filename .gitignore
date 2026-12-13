@@ -1,0 +1,5 @@
+# the raw data is downloaded by scripts/load_data.py
+data/*.zip
+data/*.csv
+*.duckdb
+__pycache__/
